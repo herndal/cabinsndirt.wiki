@@ -1,1 +1,1 @@
-Cabins 'n Dirt is
+Cabins 'n Dirt is a hip online marketplace for traveling campers to find and book spots with private hosts
