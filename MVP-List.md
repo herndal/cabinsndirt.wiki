@@ -43,4 +43,4 @@ Cabins 'n Dirt is a hip online marketplace for traveling campers to find and boo
 * Logged-in users can message hosts to inquire about a location
 * Hosts and visitors can rate each other, ratings show up on profile
 
-7. Production README (10/1/2020, 1 day)
+## 7. Production README (10/1/2020, 1 day)
