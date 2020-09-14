@@ -72,4 +72,4 @@ belongs to location and guest
 | timestamps  | datetime | not null                       |
 
 
-bonus tables: photos TBW
+###bonus: photos table to be written
