@@ -73,4 +73,6 @@ belongs to location and guest
 
 
 ### Bonus
-photos table to be written
+photos
+user profiles
+messages
