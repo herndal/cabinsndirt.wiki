@@ -25,7 +25,7 @@ Cabins 'n Dirt is a hip online marketplace for traveling campers to find and boo
 
 ## 6. Reviews (9/29/2020, 2 days)
 * Users can leave a review after a reservation ending date
-* Reviews consist of overall rating, amenities confirmation, and description
+* Reviews consist of rating and description
 * Users are prompted to leave a review upon login after reservation end date
 * Users can edit their reviews
 * Location page shows reviews
