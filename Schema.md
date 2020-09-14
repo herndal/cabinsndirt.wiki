@@ -73,6 +73,6 @@ belongs to location and guest
 
 
 ### Bonus
-photos
-user profiles
+photos,
+user profiles,
 messages
