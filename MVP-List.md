@@ -3,7 +3,7 @@ Cabins 'n Dirt is a hip online marketplace for traveling campers to find and boo
 ## 1. Hosting on Heroku (9/21/2020, 1 day)
 
 ## 2. User signup, login, authentication (9/22/2020, 1 day)
-* User can sign up, log in, maintain a session across multiple requests, log out.
+* User can sign up, log in, maintain a session, and log out.
 * Demo user is accessible to any browsing guest.
 * Login is required to host, make a reservation, or send a message
 * Search and map will be available without logging in
