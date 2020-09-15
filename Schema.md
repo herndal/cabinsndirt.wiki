@@ -43,7 +43,7 @@ belongs to location
 amenities model will have a class method returning all unique types
 when creating/editing location, hosts can pick amenities from this list or add a new one
 
-## bookings
+## reservations
 
 | column      | datatype | details                        |
 |-------------|----------|--------------------------------|
