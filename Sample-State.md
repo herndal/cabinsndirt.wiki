@@ -87,7 +87,7 @@
     }
     errors: {
         session: ["password must be 6 characters minimum]
-        reviews: ["reviews must not contain profane language"]
+        reviews: ["review must not contain profane language", "a title is required"]
     }
     session: {
         currentUserId: null
