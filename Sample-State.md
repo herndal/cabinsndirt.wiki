@@ -6,7 +6,7 @@
                 id: 1
                 email: "jimmyeatsmail@internet.wow
                 name: "Jimmy R. Trees"
-                bio: "Lonesome hermit until I found HipCamp! Come, stay, pay! Price per year"
+                bio: "Lonesome hermit until I found HipCamp! Come, stay, pay!"
                 locations: [3]
                 reservations: []
                 bookings: [6]
@@ -65,7 +65,7 @@
                 visitor_id: 2
                 location_id: 3
                 start_date: 02/01/2000
-                end_date: 02/01/2004
+                end_date: 02/04/2000
                 guests: 1
                 subtotal: 260
             }
