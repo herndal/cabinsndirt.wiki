@@ -6,7 +6,7 @@
                 id: 1
                 email: "jimmyeatsmail@internet.wow
                 name: "Jimmy R. Trees"
-                bio: "Lonesome hermit until I found HipCamp! Come, stay, pay!"
+                bio: "Lonesome hermit until I found HipCamp! Come, stay, pay! Price per year"
                 locations: [3]
                 reservations: []
                 bookings: [6]
@@ -48,7 +48,7 @@
             }
             4: {
                 id: 4
-                type: "personal locating beacons"
+                type: "personal locating beacon"
                 note: "$200 if you activate it!"
                 location_id: 3
             }
@@ -56,18 +56,41 @@
                 id: 9
                 type: "propane grill"
                 note: "shoot yer own elk!"
+                location_id: 3
             }
         }
         reservations: {
             3: {
+                id: 3
+                visitor_id: 2
+                location_id: 3
+                start_date: 02/01/2000
+                end_date: 02/01/2004
+                guests: 1
+                subtotal: 260
             }
         }
         reviews: {
             4: {
+                id: 4
+                visitor_id: 2
+                location_id: 3
+                visit_date: 02/01/2000
+                rating: 3
                 title: "Clear skies"
                 body: "I could see for miles, nothing at all! Great for getting away"
             }
         }
+    }
+    ui: {
+        loading: true/false
+    }
+    errors: {
+        session: ["password must be 6 characters minimum]
+        reviews: ["reviews must not contain profane language"]
+    }
+    session: {
+        currentUserId: null
     }
 }
 
