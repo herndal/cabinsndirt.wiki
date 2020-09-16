@@ -1,11 +1,13 @@
 ## HTML
 * `GET / - StaticPagesController#root`
 
-## session
+## API Endpoints
+
+  ## session
 * `POST /api/session - log in`
 * `DELETE /api/session - log out`
 
-## users
+  ## users
 * `POST /api/users - sign up user`
 * `GET /api/users/:id - user profile`
 * `PATCH api/users/:id - update user profile`
