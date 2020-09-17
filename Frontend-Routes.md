@@ -2,11 +2,32 @@ Frontend Component Tree:
 * `Root`
   * `App`
     * `Navbar`
-      * `Search`
     * `Main`
     * `Footer`
 
 Routes will be defined on the `App` and render further components within `Main`
 
-Not logged in:
-* "/" `Splash`
+
+* `/`
+  * `Splash`
+  * `/signin`
+  * `SessionForm`
+  * `/signup`
+  * `CreateUserForm`
+* `/discover`
+  * `LocationsIndex`
+    * `Map`
+    * `LocationIndexItem`
+* `/users/:id`
+  * `UserProfile`
+  * `UserCalendar`
+  * `UserReservations`
+    * `EditReservationForm`
+* `/locations/:id`
+  * `LocationDetail`
+    * `LocationAmenities`
+    * `LocationHost`
+    * `ReviewsIndex`
+      * `ReviewItem`
+  * `LocationPin`
+  * `ReservationForm`
