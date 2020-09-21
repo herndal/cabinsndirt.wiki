@@ -5,8 +5,10 @@
             1: {
                 id: 1
                 email: "jimmyeatsmail@internet.wow
-                name: "Jimmy R. Trees"
+                fname: "Jimmy"
+                lname: "R. Trees"
                 bio: "Lonesome hermit until I found HipCamp! Come, stay, pay!"
+                zipcode: "00004"
                 locations: [3]
                 reservations: []
                 bookings: [6]
@@ -15,8 +17,10 @@
             2: {
                 id: 2
                 email: hotshot@bigcorp.bucks
-                name: "Christy Tasks"
+                fname: "Christy"
+                lname: "Tasks"
                 bio: "Get me out of LA! I live for a challenge!"
+                zipcode: "90013"
                 locations: []
                 reservations: [3]
                 bookings: []
