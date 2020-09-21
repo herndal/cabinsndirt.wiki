@@ -4,11 +4,14 @@
 |-----------------|----------|-------------------------------|
 | id              | int      | not null, primary key         |
 | email           | string   | not null, unique, indexed     |
-| session token   | string   | not null, indexed             |
-| password digest | string   | not null                      |
-| name            | string   | not null                      |
+| session_token   | string   | not null, indexed             |
+| password_digest | string   | not null                      |
+| first_name      | string   | not null                      |
+| last_name       | string   | not null                      |
+| zip_code        | string   | not null                      |
 | bio             | text     |                               |
-| timestamps      | datetime | not null                      |
+| created_at      | datetime | not null                      |
+| updated_at      | datetime | not null                      |
 
 ## locations
 
@@ -23,7 +26,8 @@
 | price       | float    | not null, indexed              |
 | capacity    | integer  | not null, indexed              |
 | host_id     | integer  | not null, indexed, foreign key |
-| timestamps  | datetime | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
 
 associated with user via host_id (host has many locations)
 'type' refers to style of camping i.e. tent, glamping, RV site, and will be selected upon creation via dropdown
@@ -37,7 +41,8 @@ indexes added to every column that will be a search filter
 | type        | string   | not null, indexed              |
 | note        | string   |                                |
 | location_id | int      | not null, indexed, foreign key |
-| timestamps  | datetime | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
 
 belongs to location
 amenities model will have a class method returning all unique types
@@ -54,7 +59,8 @@ when creating/editing location, hosts can pick amenities from this list or add a
 | end_date    | datetime | not null                       |
 | guests      | integer  | not null                       |
 | subtotal    | float    | not null                       |
-| timestamps  | datetime | not null                       |
+| created at  | datetime | not null                       |
+| updated at  | datetime | not null                       |
 
 belongs to location and guest
 
@@ -63,13 +69,14 @@ belongs to location and guest
 | column      | datatype | details                        |
 |-------------|----------|--------------------------------|
 | id          | int      | not null, unique, primary key  |
-| visitor id  | int      | not null, indexed, foreign key |
-| location id | int      | not null, indexed, foreign key |
+| visitor_id  | int      | not null, indexed, foreign key |
+| location_id | int      | not null, indexed, foreign key |
 | visit_date  | datetime | not null                       |
 | rating      | int      | not null                       |
 | title       | string   |                                |
 | description | string   |                                |
-| timestamps  | datetime | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
 
 
 ### Bonus
