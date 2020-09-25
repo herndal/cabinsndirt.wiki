@@ -11,8 +11,7 @@
                 zipcode: "00004"
                 locations: [3]
                 reservations: []
-                bookings: [6]
-                balance: 260.00
+                reviews: []
             }
             2: {
                 id: 2
@@ -23,7 +22,6 @@
                 zipcode: "90013"
                 locations: []
                 reservations: [3]
-                bookings: []
                 reviews: [4]
             }
         }
@@ -37,7 +35,7 @@
                 latitude: -120.8743
                 price: 65
                 capacity: 2000
-                host_id: 1
+                hostId: 1
                 amenities: [4, 9, 2]
                 reservations: [3]
                 reviews: [4]
@@ -47,29 +45,43 @@
             2: {
                 id: 2
                 type: "bear canisters"
-                note: "enough for an army"
-                location_id: 3
             }
             4: {
                 id: 4
                 type: "personal locating beacon"
-                note: "$200 if you activate it!"
-                location_id: 3
             }
             9: {
                 id: 9
                 type: "propane grill"
+            }
+        }
+        locationAmenities {
+            1: {
+                id: 1
+                amenityId: 2
+                locationId: 3
+                note: null
+            }
+            2: {
+                id: 2
+                amenityId: 4
+                locationId: 3
+                note: "$200 if you activate it!"
+            }
+            3: {
+                id: 3
+                amenityId: 9
+                locationId: 3
                 note: "shoot yer own elk!"
-                location_id: 3
             }
         }
         reservations: {
             3: {
                 id: 3
-                visitor_id: 2
-                location_id: 3
-                start_date: 02/01/2000
-                end_date: 02/04/2000
+                visitorId: 2
+                locationId: 3
+                startDate: 02/01/2000
+                endDate: 02/04/2000
                 guests: 1
                 subtotal: 260
             }
@@ -77,9 +89,9 @@
         reviews: {
             4: {
                 id: 4
-                visitor_id: 2
-                location_id: 3
-                visit_date: 02/01/2000
+                visitorId: 2
+                locationId: 3
+                visitDate: 02/01/2000
                 rating: 3
                 title: "Clear skies"
                 body: "I could see for miles, nothing at all! Great for getting away"
@@ -88,23 +100,19 @@
     }
     ui: {
         loading: true/false
+        modal: null
     }
     errors: {
         session: ["password must be 6 characters minimum]
         reviews: ["review must not contain profane language", "a title is required"]
     }
     session: {
-        currentUserId: null
+        currentUserId: 2
     }
 }
 
-
-
-
-
-
-
-
-
-
 ```
+
+Bonus changes:
+User: { locations: [] } will be added during MVP Bonus: Hosting
+User: { bookings: [] } will be added during MVP Bonus: Hosting
