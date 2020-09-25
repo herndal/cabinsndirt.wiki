@@ -114,3 +114,4 @@
 Bonus changes:
 User: { locations: [] } will be added during MVP Bonus: Hosting
 User: { bookings: [] } will be added during MVP Bonus: Hosting
+Locations: { hostId: int } will be added during MVP Bonus: Hosting
