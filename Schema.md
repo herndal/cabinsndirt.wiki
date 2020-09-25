@@ -90,7 +90,7 @@ belongs to location and guest.
 | visit_date     | datetime | not null                       |
 | rating         | int      | not null, indexed              |
 | title          | string   |                                |
-| description    | string   |                                |
+| body           | string   |                                |
 | created_at     | datetime | not null                       |
 | updated_at     | datetime | not null                       |
 
