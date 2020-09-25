@@ -42,6 +42,13 @@
                 reviews: [4]
             }
         }
+        photos: {
+            8: {
+                id: 8
+                url: bigalaska.net/tundra_stock
+                locationId: 3
+            }
+        }
         amenities: {
             2: {
                 id: 2
