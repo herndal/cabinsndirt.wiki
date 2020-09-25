@@ -108,9 +108,11 @@
     }
 }
 
-```
 
 Bonus changes:
-locations: [] will be added to User during MVP Bonus: Hosting..
-bookings: [] will be added to User during MVP Bonus: Hosting..
-hostId: int will be added to User during MVP Bonus: Hosting
+For MVP Bonus: Hosting: 
+locations: [] will be added to User.
+bookings: [] will be added to User.
+hostId: int will be added to User.
+
+```
