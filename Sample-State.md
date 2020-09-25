@@ -111,6 +111,6 @@
 ```
 
 Bonus changes:
-entities: user: id: locations: [] will be added during MVP Bonus: Hosting
-entities: user: id: bookings: [] will be added during MVP Bonus: Hosting
-entities: locations: id: hostId: int will be added during MVP Bonus: Hosting
+locations: [] will be added to User during MVP Bonus: Hosting..
+bookings: [] will be added to User during MVP Bonus: Hosting..
+hostId: int will be added to User during MVP Bonus: Hosting
