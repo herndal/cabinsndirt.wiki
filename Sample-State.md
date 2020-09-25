@@ -93,7 +93,8 @@
 }
 
 Notes:
-Location accesses amenities on locations join table to retrieve linked amenities as well as notes, returning one object per amenity i.e. {foreign key: note}.
+Location accesses amenities on locations join table to retrieve linked amenities as
+ well as notes, returning one object per amenity i.e. {foreign key: note}.
 
 Bonus changes:
   For MVP Bonus: Hosting: 
