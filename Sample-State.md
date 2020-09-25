@@ -112,7 +112,7 @@
 Bonus changes:
   For MVP Bonus: Hosting: 
     locations: [] will be added to User.
-    bookings: [] will be added to User.
-    hostId: int will be added to User.
+    bookings: []  will be added to User.
+    hostId: int   will be added to Location.
 
 ```
