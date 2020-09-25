@@ -69,7 +69,6 @@ belongs to location and amenities
 | id          | int      | not null, unique, primary key  |
 | visitor_id  | int      | not null, indexed, foreign key |
 | location_id | int      | not null, indexed, foreign key |
-| confirmed   | boolean  | not null, default false
 | start_date  | datetime | not null                       |
 | end_date    | datetime | not null                       |
 | guests      | integer  | not null                       |
@@ -78,8 +77,7 @@ belongs to location and amenities
 | updated_at  | datetime | not null                       |
 
 belongs to location and guest.
-'confirmed' flags if the host has approved the reservation;
-until MVP bonus hosting has been implemented, this will default to true
+'confirmed' boolean column will be added during MVP Bonus: Hosting
 
 ## reviews
 
