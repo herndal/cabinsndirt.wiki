@@ -33,7 +33,11 @@
                 latitude: -120.8743
                 price: 65
                 capacity: 2000
-                amenities: [4, 9, 2]
+                amenities: [
+                    2: null, 
+                    4: "$200 if you activate it!", 
+                    9: "shoot yer own elk!"
+                ]
                 reservations: [3]
                 reviews: [4]
             }
@@ -50,26 +54,6 @@
             9: {
                 id: 9
                 type: "propane grill"
-            }
-        }
-        locationAmenities {
-            1: {
-                id: 1
-                amenityId: 2
-                locationId: 3
-                note: null
-            }
-            2: {
-                id: 2
-                amenityId: 4
-                locationId: 3
-                note: "$200 if you activate it!"
-            }
-            3: {
-                id: 3
-                amenityId: 9
-                locationId: 3
-                note: "shoot yer own elk!"
             }
         }
         reservations: {
@@ -108,11 +92,14 @@
     }
 }
 
+Notes:
+Location accesses amenities on locations join table to retrieve linked amenities as well as notes, returning one object per amenity, {foreign key: note}.
 
 Bonus changes:
   For MVP Bonus: Hosting: 
-    locations: [] will be added to User.
-    bookings: []  will be added to User.
-    hostId: int   will be added to Location.
+    locations: []         will be added to User.
+    bookings: []          will be added to User.
+    hostId: int           will be added to Location.
+    confirmed: boolean    will be added to Reservation.
 
 ```
