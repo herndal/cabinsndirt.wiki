@@ -59,8 +59,8 @@ when creating/editing location, hosts can pick amenities from this list or add a
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
-index for uniqueness of amenity_id in the scope of location_id: only one of an amenity type per location
-belongs to location and amenities
+index for uniqueness of amenity_id in the scope of location_id: only one of an amenity type per location.
+Belongs to location and amenities
 'notes' column is for hosts to add nuance to their amenities
 
 ## reservations
