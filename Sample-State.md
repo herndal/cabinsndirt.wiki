@@ -33,7 +33,6 @@
                 latitude: -120.8743
                 price: 65
                 capacity: 2000
-                hostId: 1
                 amenities: [4, 9, 2]
                 reservations: [3]
                 reviews: [4]
