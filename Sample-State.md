@@ -33,6 +33,7 @@
                 latitude: -120.8743
                 price: 65
                 capacity: 2000
+                photos: [8]
                 amenities: [
                     2: null, 
                     4: "$200 if you activate it!", 
@@ -46,7 +47,6 @@
             8: {
                 id: 8
                 url: bigalaska.net/tundra_stock
-                locationId: 3
             }
         }
         amenities: {
