@@ -35,6 +35,17 @@ associated with user via host_id (host has many locations)
 'type' refers to style of camping i.e. tent, glamping, RV site, and will be selected upon creation via dropdown
 indexes added to every column that will be a search filter
 
+## photos
+
+| column      | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | int      | not null, primary key          |
+| url         | string   | not null                       |
+| location_id | integer  | not null, indexed, foreign key |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+
 ## amenities
 
 | column      | datatype | details                        |
@@ -98,6 +109,5 @@ index with uniqueness verification on visitor id within the scope of visit date;
 user can only submit one review for reservation
 
 ### Bonus
-photos,
 user profiles,
 messages
