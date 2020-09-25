@@ -13,6 +13,8 @@
 | created_at      | datetime | not null                      |
 | updated_at      | datetime | not null                      |
 
+bonus 'ratings' column will be added and indexed in MVP bonus: User profiles.
+
 ## locations
 
 | column      | datatype | details                        |
@@ -39,14 +41,26 @@ indexes added to every column that will be a search filter
 |-------------|----------|--------------------------------|
 | id          | int      | not null, unique, primary key  |
 | type        | string   | not null, indexed              |
-| note        | string   |                                |
-| location_id | int      | not null, indexed, foreign key |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
 belongs to location
 amenities model will have a class method returning all unique types
 when creating/editing location, hosts can pick amenities from this list or add a new one
+
+## amenities on locations join table
+
+| column      | datatype | details                        |
+|-------------|----------|--------------------------------|
+| id          | int      | not null, unique, primary key  |
+| location_id | int      | not null, indexed, foreign key |
+| amenity_id  | int      | not null, indexed, foreign key |
+| note        | string   |                                |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
+
+belongs to location and amenities
+'notes' column is for hosts to add nuance to their amenities
 
 ## reservations
 
@@ -55,29 +69,34 @@ when creating/editing location, hosts can pick amenities from this list or add a
 | id          | int      | not null, unique, primary key  |
 | visitor_id  | int      | not null, indexed, foreign key |
 | location_id | int      | not null, indexed, foreign key |
+| confirmed   | boolean  | not null, default false
 | start_date  | datetime | not null                       |
 | end_date    | datetime | not null                       |
 | guests      | integer  | not null                       |
 | subtotal    | float    | not null                       |
-| created at  | datetime | not null                       |
-| updated at  | datetime | not null                       |
+| created_at  | datetime | not null                       |
+| updated_at  | datetime | not null                       |
 
-belongs to location and guest
+belongs to location and guest.
+'confirmed' flags if the host has approved the reservation;
+until MVP bonus hosting has been implemented, this will default to true
 
 ## reviews
 
 | column      | datatype | details                        |
 |-------------|----------|--------------------------------|
-| id          | int      | not null, unique, primary key  |
-| visitor_id  | int      | not null, indexed, foreign key |
-| location_id | int      | not null, indexed, foreign key |
-| visit_date  | datetime | not null                       |
-| rating      | int      | not null                       |
-| title       | string   |                                |
-| description | string   |                                |
-| created_at  | datetime | not null                       |
-| updated_at  | datetime | not null                       |
+| id             | int      | not null, unique, primary key  |
+| visitor_id     | int      | not null, indexed, foreign key |
+| location_id    | int      | not null, indexed, foreign key |
+| visit_date     | datetime | not null                       |
+| rating         | int      | not null, indexed              |
+| title          | string   |                                |
+| description    | string   |                                |
+| created_at     | datetime | not null                       |
+| updated_at     | datetime | not null                       |
 
+index with uniqueness verification on visitor id within the scope of visit date;
+user can only submit one review for reservation
 
 ### Bonus
 photos,
