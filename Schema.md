@@ -83,8 +83,8 @@ until MVP bonus hosting has been implemented, this will default to true
 
 ## reviews
 
-| column      | datatype | details                        |
-|-------------|----------|--------------------------------|
+| column         | datatype | details                        |
+|----------------|----------|--------------------------------|
 | id             | int      | not null, unique, primary key  |
 | visitor_id     | int      | not null, indexed, foreign key |
 | location_id    | int      | not null, indexed, foreign key |
