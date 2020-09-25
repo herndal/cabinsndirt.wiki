@@ -9,7 +9,6 @@
                 lname: "R. Trees"
                 bio: "Lonesome hermit until I found HipCamp! Come, stay, pay!"
                 zipcode: "00004"
-                locations: [3]
                 reservations: []
                 reviews: []
             }
@@ -20,7 +19,6 @@
                 lname: "Tasks"
                 bio: "Get me out of LA! I live for a challenge!"
                 zipcode: "90013"
-                locations: []
                 reservations: [3]
                 reviews: [4]
             }
