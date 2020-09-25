@@ -45,6 +45,7 @@ indexes added to every column that will be a search filter
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
+belongs to location
 
 ## amenities
 
