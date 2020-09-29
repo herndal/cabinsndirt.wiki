@@ -22,7 +22,7 @@ bonus 'ratings' column will be added and indexed in MVP bonus: User profiles.
 | id          | int      | not null, primary key          |
 | description | text     |                                |
 | address     | string   | not null, indexed              |
-| type        | string   | not null                       |
+| types       | string   | not null                       |
 | longitude   | float    | not null                       |
 | latitude    | float    | not null                       |
 | price       | float    | not null, indexed              |
@@ -31,7 +31,8 @@ bonus 'ratings' column will be added and indexed in MVP bonus: User profiles.
 | updated_at  | datetime | not null                       |
 
 associated with user via host_id (host has many locations)
-'type' refers to style of camping i.e. tent, glamping, RV site, and will be selected upon creation via dropdown
+'types' refers to style of camping i.e. tent, glamping, RV site, and will be selected upon creation via dropdown
+One location can contain multiple types of camping; each keyword will be separated by a space in the string
 indexes added to every column that will be a search filter. host_id column will be added for MVP Bonus: Auth
 
 ## photos
