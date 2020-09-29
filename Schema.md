@@ -27,13 +27,12 @@ bonus 'ratings' column will be added and indexed in MVP bonus: User profiles.
 | latitude    | float    | not null                       |
 | price       | float    | not null, indexed              |
 | capacity    | integer  | not null, indexed              |
-| host_id     | integer  | not null, indexed, foreign key |
 | created_at  | datetime | not null                       |
 | updated_at  | datetime | not null                       |
 
 associated with user via host_id (host has many locations)
 'type' refers to style of camping i.e. tent, glamping, RV site, and will be selected upon creation via dropdown
-indexes added to every column that will be a search filter
+indexes added to every column that will be a search filter. host_id column will be added for MVP Bonus: Auth
 
 ## photos
 
