@@ -17,12 +17,12 @@ Cabins 'n Dirt is a hip online marketplace for traveling campers to find and boo
 * Hosts and visitors can upload photos for a location. Hosts can choose the primary photo and delete photos.
 * Location show page will show all photos. Clicking on a photo brings it up enlarged in a modal that has looping scroll
 
-## 4. Reservations (9/30/2020, 2 days)
+## 4. Reservations (9/28/2020, 2 days)
 * Logged in users can instant-book a location that is available, then it becomes unavailable
 * Users can view a calendar with their confirmed reservations
 * Users can cancel bookings
 
-## 5. Search (9/28/2020, 2 days)
+## 5. Search (9/30/2020, 2 days)
 * Visitors can query for locations by region and availability
 * Visitors can scroll through a map with pins for locations
 * Visitors can search an index of locations and apply filters for type of camping
